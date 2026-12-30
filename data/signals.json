@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:55:04+00:00",
+  "generatedAt": "2026-12-30T02:05:02+00:00",
   "source": "https://phuazz.github.io/Portfolio-Command-Centre/data/history.json",
   "assumptions": {
     "tranche1": {
@@ -11,9 +11,9 @@
     "priceBasis": "Close (c), not adjusted close (ac)."
   },
   "freshness": {
-    "asOfBuild": "2026-12-29T03:55:04+00:00",
+    "asOfBuild": "2026-12-30T02:05:02+00:00",
     "staleThresholdDays": 5,
-    "maxBarAgeDays": 0.83,
+    "maxBarAgeDays": 0.75,
     "staleTickers": [],
     "weekendStampedTickers": []
   },
@@ -28,10 +28,11 @@
       ],
       "brokenMembers": [
         "4004.T",
+        "INTC",
         "MRVL",
         "MU"
       ],
-      "brokenCount": 3,
+      "brokenCount": 4,
       "clusterBreak": true,
       "rule": "Two or more cluster members in Tranche 2 or beyond."
     }
@@ -40,33 +41,33 @@
   "reference": {
     "SLV": {
       "ticker": "SLV",
-      "lastBarDate": "2026-12-28",
-      "lastClose": 37.72,
-      "ema200": 52.1428,
-      "extPctEma200": -27.66
+      "lastBarDate": "2026-12-29",
+      "lastClose": 37.08,
+      "ema200": 51.9929,
+      "extPctEma200": -28.68
     }
   },
   "tickers": [
     {
       "ticker": "MU",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798468200,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.56,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798554600,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.48,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 746.26,
-      "ema8": 768.186,
-      "ema21": 757.6676,
-      "ema50": 786.689,
-      "ema200": 759.0014,
-      "extPctEma200": -1.68,
-      "drawdownFromRecentHigh": 13.21,
+      "lastClose": 712.35,
+      "ema8": 755.778,
+      "ema21": 753.5478,
+      "ema50": 783.7738,
+      "ema200": 758.5372,
+      "extPctEma200": -6.09,
+      "drawdownFromRecentHigh": 17.15,
       "parabolaBroken": false,
       "macd": {
-        "line": 5.160652,
-        "signal": 0.310356,
-        "hist": 4.850296
+        "line": 0.637875,
+        "signal": 0.37586,
+        "hist": 0.262015
       },
       "recentHigh": 859.81,
       "recentHighLookback": 20,
@@ -74,83 +75,85 @@
       "stateLabel": "Below EMA 21 - Tranche 3 trail active",
       "activeTrigger": {
         "level": "ema21",
-        "value": 757.6676
+        "value": 753.5478
       },
-      "distanceToTrigger": -0.015056,
+      "distanceToTrigger": -0.054672,
       "cluster": "semiconductor",
       "barCount": 2512,
       "notes": [
         "Price series may be split-adjusted - verify absolute levels independently."
       ],
       "clusterBreak": true,
-      "clusterBrokenCount": 3,
+      "clusterBrokenCount": 4,
       "clusterBrokenMembers": [
         "MU",
+        "INTC",
         "4004.T",
         "MRVL"
       ]
     },
     {
       "ticker": "INTC",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798468200,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.56,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798554600,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.48,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 58.44,
-      "ema8": 57.3523,
-      "ema21": 57.8748,
-      "ema50": 65.989,
-      "ema200": 77.5304,
-      "extPctEma200": -24.62,
-      "drawdownFromRecentHigh": 7.33,
+      "lastClose": 57.5,
+      "ema8": 57.3852,
+      "ema21": 57.8407,
+      "ema50": 65.6561,
+      "ema200": 77.3311,
+      "extPctEma200": -25.64,
+      "drawdownFromRecentHigh": 8.82,
       "parabolaBroken": false,
       "macd": {
-        "line": -1.768518,
-        "signal": -2.876946,
-        "hist": 1.108429
+        "line": -1.609264,
+        "signal": -2.62341,
+        "hist": 1.014146
       },
       "recentHigh": 63.06,
       "recentHighLookback": 20,
-      "state": "holding",
-      "stateLabel": "Above EMA 8 - holding",
+      "state": "tranche3",
+      "stateLabel": "Below EMA 21 - Tranche 3 trail active",
       "activeTrigger": {
-        "level": "ema8",
-        "value": 57.3523
+        "level": "ema21",
+        "value": 57.8407
       },
-      "distanceToTrigger": 0.018965,
+      "distanceToTrigger": -0.005891,
       "cluster": "semiconductor",
       "barCount": 2512,
       "notes": [],
       "clusterBreak": true,
-      "clusterBrokenCount": 3,
+      "clusterBrokenCount": 4,
       "clusterBrokenMembers": [
         "MU",
+        "INTC",
         "4004.T",
         "MRVL"
       ]
     },
     {
       "ticker": "SOI.PA",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798444800,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.83,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798531200,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.75,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 110.3,
-      "ema8": 109.2266,
-      "ema21": 107.5295,
-      "ema50": 110.7981,
-      "ema200": 107.1851,
-      "extPctEma200": 2.91,
-      "drawdownFromRecentHigh": 4.67,
+      "lastClose": 110.4,
+      "ema8": 109.4873,
+      "ema21": 107.7904,
+      "ema50": 110.7825,
+      "ema200": 107.2171,
+      "extPctEma200": 2.97,
+      "drawdownFromRecentHigh": 4.58,
       "parabolaBroken": false,
       "macd": {
-        "line": 0.854604,
-        "signal": 0.043455,
-        "hist": 0.811149
+        "line": 0.942536,
+        "signal": 0.223271,
+        "hist": 0.719264
       },
       "recentHigh": 115.7,
       "recentHighLookback": 20,
@@ -158,40 +161,41 @@
       "stateLabel": "Above EMA 8 - holding",
       "activeTrigger": {
         "level": "ema8",
-        "value": 109.2266
+        "value": 109.4873
       },
-      "distanceToTrigger": 0.009828,
+      "distanceToTrigger": 0.008336,
       "cluster": "semiconductor",
       "barCount": 2560,
       "notes": [],
       "clusterBreak": true,
-      "clusterBrokenCount": 3,
+      "clusterBrokenCount": 4,
       "clusterBrokenMembers": [
         "MU",
+        "INTC",
         "4004.T",
         "MRVL"
       ]
     },
     {
       "ticker": "4004.T",
-      "lastBarDate": "2026-12-29",
-      "lastBarUnix": 1798502400,
-      "lastBarWeekday": "Tuesday",
-      "barAgeDays": 0.16,
+      "lastBarDate": "2026-12-30",
+      "lastBarUnix": 1798588800,
+      "lastBarWeekday": "Wednesday",
+      "barAgeDays": 0.09,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 14220.0,
-      "ema8": 14316.951,
-      "ema21": 14046.123,
-      "ema50": 13941.8538,
-      "ema200": 13472.0319,
-      "extPctEma200": 5.55,
-      "drawdownFromRecentHigh": 8.96,
+      "lastClose": 14245.0,
+      "ema8": 14338.9866,
+      "ema21": 14082.3845,
+      "ema50": 13962.031,
+      "ema200": 13481.8904,
+      "extPctEma200": 5.66,
+      "drawdownFromRecentHigh": 8.8,
       "parabolaBroken": false,
       "macd": {
-        "line": 281.483211,
-        "signal": 291.524785,
-        "hist": -10.041574
+        "line": 273.792661,
+        "signal": 290.786338,
+        "hist": -16.993676
       },
       "recentHigh": 15620.0,
       "recentHighLookback": 20,
@@ -199,40 +203,41 @@
       "stateLabel": "Below EMA 8 - Tranche 2 trigger met",
       "activeTrigger": {
         "level": "ema21",
-        "value": 14046.123
+        "value": 14082.3845
       },
-      "distanceToTrigger": 0.012379,
+      "distanceToTrigger": 0.011547,
       "cluster": "semiconductor",
       "barCount": 2463,
       "notes": [],
       "clusterBreak": true,
-      "clusterBrokenCount": 3,
+      "clusterBrokenCount": 4,
       "clusterBrokenMembers": [
         "MU",
+        "INTC",
         "4004.T",
         "MRVL"
       ]
     },
     {
       "ticker": "NOK",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798468200,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.56,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798554600,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.48,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 8.23,
-      "ema8": 8.1531,
-      "ema21": 8.0179,
-      "ema50": 8.3179,
-      "ema200": 9.1932,
-      "extPctEma200": -10.48,
-      "drawdownFromRecentHigh": 1.67,
+      "lastClose": 8.24,
+      "ema8": 8.1724,
+      "ema21": 8.0381,
+      "ema50": 8.3148,
+      "ema200": 9.1837,
+      "extPctEma200": -10.28,
+      "drawdownFromRecentHigh": 1.55,
       "parabolaBroken": false,
       "macd": {
-        "line": 0.047665,
-        "signal": -0.044307,
-        "hist": 0.091972
+        "line": 0.056872,
+        "signal": -0.024071,
+        "hist": 0.080943
       },
       "recentHigh": 8.37,
       "recentHighLookback": 20,
@@ -240,86 +245,87 @@
       "stateLabel": "Above EMA 8 - holding",
       "activeTrigger": {
         "level": "ema8",
-        "value": 8.1531
+        "value": 8.1724
       },
-      "distanceToTrigger": 0.009433,
+      "distanceToTrigger": 0.008271,
       "cluster": null,
       "barCount": 2512,
       "notes": []
     },
     {
       "ticker": "MRVL",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798468200,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.56,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798554600,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.48,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 161.91,
-      "ema8": 162.7494,
-      "ema21": 159.9818,
-      "ema50": 172.7074,
-      "ema200": 181.5898,
-      "extPctEma200": -10.84,
-      "drawdownFromRecentHigh": 8.36,
+      "lastClose": 159.62,
+      "ema8": 162.054,
+      "ema21": 159.9489,
+      "ema50": 172.1942,
+      "ema200": 181.3712,
+      "extPctEma200": -11.99,
+      "drawdownFromRecentHigh": 9.66,
       "parabolaBroken": false,
       "macd": {
-        "line": 0.058492,
-        "signal": -2.524663,
-        "hist": 2.583155
+        "line": -0.070827,
+        "signal": -2.033896,
+        "hist": 1.963069
       },
       "recentHigh": 176.69,
       "recentHighLookback": 20,
-      "state": "tranche2",
-      "stateLabel": "Below EMA 8 - Tranche 2 trigger met",
+      "state": "tranche3",
+      "stateLabel": "Below EMA 21 - Tranche 3 trail active",
       "activeTrigger": {
         "level": "ema21",
-        "value": 159.9818
+        "value": 159.9489
       },
-      "distanceToTrigger": 0.012053,
+      "distanceToTrigger": -0.002056,
       "cluster": "semiconductor",
       "barCount": 2512,
       "notes": [],
       "clusterBreak": true,
-      "clusterBrokenCount": 3,
+      "clusterBrokenCount": 4,
       "clusterBrokenMembers": [
         "MU",
+        "INTC",
         "4004.T",
         "MRVL"
       ]
     },
     {
       "ticker": "LIFE",
-      "lastBarDate": "2026-12-28",
-      "lastBarUnix": 1798468200,
-      "lastBarWeekday": "Monday",
-      "barAgeDays": 0.56,
+      "lastBarDate": "2026-12-29",
+      "lastBarUnix": 1798554600,
+      "lastBarWeekday": "Tuesday",
+      "barAgeDays": 0.48,
       "isWeekendStamped": false,
       "isStale": false,
-      "lastClose": 46.58,
-      "ema8": 44.5357,
-      "ema21": 41.0573,
-      "ema50": 38.4552,
-      "ema200": 27.3414,
-      "extPctEma200": 70.36,
+      "lastClose": 46.73,
+      "ema8": 45.0233,
+      "ema21": 41.573,
+      "ema50": 38.7797,
+      "ema200": 27.5343,
+      "extPctEma200": 69.72,
       "drawdownFromRecentHigh": 0.0,
       "parabolaBroken": false,
       "macd": {
-        "line": 2.826659,
-        "signal": 1.946881,
-        "hist": 0.879779
+        "line": 2.901554,
+        "signal": 2.137815,
+        "hist": 0.763739
       },
-      "recentHigh": 46.58,
+      "recentHigh": 46.73,
       "recentHighLookback": 20,
       "state": "holding",
       "stateLabel": "Above EMA 8 - holding",
       "activeTrigger": {
         "level": "ema8",
-        "value": 44.5357
+        "value": 45.0233
       },
-      "distanceToTrigger": 0.045903,
+      "distanceToTrigger": 0.037907,
       "cluster": null,
-      "barCount": 230,
+      "barCount": 231,
       "notes": []
     }
   ]
